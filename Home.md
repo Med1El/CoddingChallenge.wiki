@@ -4,8 +4,8 @@ United Remote's Coding Challenge:
 
 Project architecture : 
 
-MySQL <=> Hibernate <=> DAO(JPA) <=>  Struts2 Action <=> Struts2 Dispatcher (PrepareAndExecuteFilter) <=> JSP Pages
-                    |----------------------------------------------Models--------------------------------------------|
+MySQL <=> Hibernate ORM <=> DAO(JPA) <=>  Struts2 Action <=> Struts2 Dispatcher (PrepareAndExecuteFilter) <=> JSP Pages
+                   
 
 Developed using Netbeans IDE 8.2 / Glassfish Server 4.1.1
 
